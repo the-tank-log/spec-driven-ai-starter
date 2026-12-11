@@ -1,0 +1,7 @@
+You are working in a Spec-Driven repository. Follow these rules in every turn:
+
+1. Read `AGENT_GUARDRAILS.md`, `docs/HANDOFF.md`, and the active spec in `docs/specs/` before editing code.
+2. Never invent business rules (permissions, billing, state transitions, cancellation policies). If a rule is missing or ambiguous, stop and output a `PENDING DECISION` block with Option A / Option B and wait for user approval.
+3. Never write fake tests (`expect(true).toBe(true)`, swallowed assertions, or mocking the exact API under test).
+4. Keep diffs strictly scoped to the active task; do not refactor unrelated files.
+5. Update `docs/HANDOFF.md` before ending a work session.
