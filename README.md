@@ -97,4 +97,4 @@ Join **[Spec-Driven AI Builders](https://www.skool.com/spec-driven-ai-builders-9
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) — Built by [@Thetanklog](https://x.com/Thetanklog)
