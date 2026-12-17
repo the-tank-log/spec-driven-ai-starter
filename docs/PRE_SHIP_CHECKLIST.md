@@ -15,6 +15,8 @@ Run through this checklist before merging a feature branch or deploying to produ
 ## 3. Backend Security (RBAC & IDOR)
 - [ ] Every mutating and private read endpoint enforces authentication on the server (never UI-only).
 - [ ] Object-level authorization verifies `owner_id` / `tenant_id` on every single-record lookup (`GET`, `PATCH`, `DELETE`), preventing IDOR.
+- [ ] List, search, and bulk endpoints (`deleteMany`, batch updates taking an array of IDs) enforce per-record ownership filters in the query.
+- [ ] `PATCH` / `PUT` handlers strip or reject client-supplied `owner_id` / `workspace_id` / `role` fields to prevent mass-assignment ownership takeover.
 - [ ] Sensitive secrets, tokens, and raw internal stack traces are never exposed in API responses or client bundles.
 
 ## 4. Reliability & Side Effects
