@@ -33,6 +33,11 @@ Want to see what filled-out production files look like before copying the blank 
 | [`03-HANDOFF.md`](examples/saas-order-cancellation/03-HANDOFF.md) | Real filled-out cross-session handoff with exact verification commands, modified files, and the next atomic step |
 | [`04-PROMPTS.md`](examples/saas-order-cancellation/04-PROMPTS.md) | 3 copy-paste prompts for starting from spec, writing a clean session handoff, and enforcing honest Playwright E2E checks |
 | [`acceptance-gate.spec.ts`](examples/playwright/acceptance-gate.spec.ts) | Minimal Playwright test asserting real HTTP `201`, database persistence across `page.reload()`, and `401`/`403`/`404` IDOR rejection |
+| [`examples/prodweave-export/`](examples/prodweave-export/README.md) | Real 774-line Markdown blueprint exported directly from [Prodweave Live Demo](https://prodweave.thetanklog.com/?demo=true) (`25` components, `147` use cases, `29` ERD tables, `3` user flows) |
+
+### Visual Spec Example (Exported From Prodweave Live Demo)
+
+![Prodweave Interactive Feature Map — Mini Mart POS System](examples/prodweave-export/prodweave-feature-map.png)
 
 ---
 
