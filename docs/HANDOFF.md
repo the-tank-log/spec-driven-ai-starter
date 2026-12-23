@@ -16,7 +16,9 @@ Update this file at the end of every coding session so the next agent or develop
 
 ## 2. Completed & Verified
 
-- [x] <Completed item> — verified by `<exact command or test result>`
+*(Keep only the latest result per test command and include the commit SHA so incoming sessions can tell if a rebase or new push made this handoff stale.)*
+
+- [x] `<short-sha>` <Completed item> — verified by `<exact command and latest pass/fail output>`
 
 ---
 
